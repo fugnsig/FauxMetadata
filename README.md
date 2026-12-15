@@ -154,6 +154,10 @@ Report security vulnerabilities privately through [GitHub's vulnerability report
 
 Metadata reading and writing uses [ExifTool](https://exiftool.org/) by Phil Harvey, bundled with a [Strawberry Perl](https://strawberryperl.com/) runtime. The app is built with [Tauri](https://tauri.app/).
 
+## Support
+
+If you find FauxMetadata useful, you can support development on [Ko-fi](https://ko-fi.com/rimjobs).
+
 ## Licence
 
 FauxMetadata is released under the [MIT Licence](LICENSE). Bundled third-party components keep their own licences: ExifTool is distributed under the same terms as Perl (Artistic Licence or GPL). See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and the licence files shipped in `src-tauri/resources/exiftool/`.
