@@ -160,4 +160,4 @@ If you find FauxMetadata useful, you can support development on [Ko-fi](https://
 
 ## Licence
 
-FauxMetadata is released under the [MIT Licence](LICENSE). Bundled third-party components keep their own licences: ExifTool is distributed under the same terms as Perl (Artistic Licence or GPL). See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and the licence files shipped in `src-tauri/resources/exiftool/`.
+FauxMetadata is © 2026 fugnsig, released under [CC BY-NC-SA 4.0](LICENSE): free to share and adapt for non-commercial use, with credit, and adaptations stay under the same licence. No selling. Earlier releases remain MIT. Bundled third-party components keep their own licences: ExifTool is distributed under the same terms as Perl (Artistic Licence or GPL). See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and the licence files shipped in `src-tauri/resources/exiftool/`.

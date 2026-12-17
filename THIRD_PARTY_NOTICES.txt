@@ -1,6 +1,6 @@
 # Third-party notices
 
-FauxMetadata application source is distributed under the MIT licence. Bundled third-party components retain their own licences.
+FauxMetadata application source is distributed under the CC BY-NC-SA 4.0 licence. Bundled third-party components retain their own licences.
 
 - **ExifTool 13.60**, Phil Harvey: [upstream](https://exiftool.org/), [source tag](https://github.com/exiftool/exiftool/tree/13.60). ExifTool uses the same licence terms as Perl (Artistic or GPL). Source, documentation and licence text are retained in the bundled `resources/exiftool/exiftool_files` tree.
 - **Strawberry Perl Windows runtime**, [Strawberry Perl](https://strawberryperl.com/). Licence materials are retained as `LICENSE` and `Licenses_Strawberry_Perl.zip` in `exiftool_files`.

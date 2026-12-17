@@ -3,7 +3,7 @@ name = "fauxmetadata"
 version = "1.0.0"
 edition = "2021"
 description = "Offline lossless image metadata inspector and sanitised-copy exporter"
-license = "MIT"
+license = "CC-BY-NC-SA-4.0"
 
 [lib]
 name = "fauxmetadata_lib"
